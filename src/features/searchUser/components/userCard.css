@@ -1,0 +1,23 @@
+.card__container {
+  width: 360px;
+  height: 315px;
+  padding: 24px;
+  border-radius: 16px;
+  box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, 0.1);
+}
+
+.card__name {
+  font-weight: 600;
+  font-size: 24px;
+  margin-bottom: 24px;
+}
+
+.card__description {
+  display: flex;
+  gap: 14px;
+  align-items: center;
+}
+
+.card__description:not(:last-child) {
+  margin-bottom: 12px;
+}
